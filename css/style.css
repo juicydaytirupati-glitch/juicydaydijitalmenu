@@ -1,0 +1,44 @@
+body {
+    background-color: #fcfbf7;
+    font-family: system-ui, -apple-system, sans-serif;
+}
+
+/* UI Pop-Up Keyframes */
+@keyframes popUp {
+    from { opacity: 0; transform: scale(0.9) translateY(20px); }
+    to { opacity: 1; transform: scale(1) translateY(0); }
+}
+
+.animate-ui {
+    animation: popUp 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.2) both;
+}
+
+/* Interactive Table and Menu Cards */
+.interactive-card {
+    transition: all 0.2s cubic-bezier(0.25, 0.8, 0.25, 1);
+    border-radius: 16px !important;
+    cursor: pointer;
+}
+.interactive-card:hover {
+    transform: translateY(-5px) scale(1.03);
+    box-shadow: 0 12px 22px rgba(220, 53, 69, 0.15) !important;
+}
+
+.btn-click {
+    transition: transform 0.1s ease;
+}
+.btn-click:active {
+    transform: scale(0.92);
+}
+
+.live-pulse {
+    animation: pulse 2s infinite ease-in-out;
+}
+@keyframes pulse {
+    0% { transform: scale(0.95); opacity: 0.5; }
+    50% { transform: scale(1.05); opacity: 1; }
+    100% { transform: scale(0.95); opacity: 0.5; }
+}
+
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
